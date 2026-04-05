@@ -1,7 +1,12 @@
-# Ignore platform-specific boilerplate for language stats
-android/* linguist-vendored
-ios/* linguist-vendored
-windows/* linguist-vendored
-linux/* linguist-vendored
-macos/* linguist-vendored
-web/* linguist-vendored
+# Mark all platform-specific code as vendored (ignored by stats)
+android/** linguist-vendored
+ios/** linguist-vendored
+windows/** linguist-vendored
+linux/** linguist-vendored
+macos/** linguist-vendored
+web/** linguist-vendored
+
+# Also ignore build artifacts and lock files
+build/** linguist-vendored
+.dart_tool/** linguist-vendored
+pubspec.lock linguist-vendored
